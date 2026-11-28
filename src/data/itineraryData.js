@@ -56,6 +56,15 @@ export const CATEGORIES = {
 
 export const CHANGELOG = [
   {
+    "version": 6,
+    "date": "2026-11-28",
+    "items": [
+      "Seguro-viagem contratado (Porto Seguro, Plano Europa), com o telefone da central de emergência.",
+      "Ópera comprada: Die Fledermaus na Volksoper, 31/12 às 19h.",
+      "Noite de 31/12 reorganizada: jantar cedo no Silvesterpfad, ópera e meia-noite no centro."
+    ]
+  },
+  {
     "version": 5,
     "date": "2026-11-15",
     "items": [
@@ -113,12 +122,17 @@ export const CHECKLIST = [
   {
     "id": "seg-tcheca",
     "group": "Seguro-viagem",
-    "text": "Seguro com repatriação, urgência, internação e morte (exigido na República Tcheca)"
+    "text": "Seguro contratado (Porto Seguro, Plano Europa): voucher de cada viajante salvo no celular e impresso (exigido na República Tcheca)"
   },
   {
     "id": "seg-30000",
     "group": "Seguro-viagem",
-    "text": "Cobertura mínima de € 30.000 para todo o Espaço Schengen"
+    "text": "Anotar a Central de emergência 24 h: +55 (11) 3366-3330 (ligação a cobrar)"
+  },
+  {
+    "id": "imp-opera",
+    "group": "Imprimir",
+    "text": "Ingressos da Volksoper (31/12) no celular ou impressos, com o código de barras legível"
   },
   {
     "id": "roupa-camadas",
@@ -398,8 +412,8 @@ export const CITIES = {
 };
 
 export const DATA_VERSION = {
-  "number": 5,
-  "updatedAt": "2026-11-15"
+  "number": 6,
+  "updatedAt": "2026-11-28"
 };
 
 export const DAYS = [
@@ -1184,7 +1198,7 @@ export const DAYS = [
     "city": "viena",
     "title": "Viena — Hofburg e Réveillon",
     "baseHotel": "wienderland",
-    "holidayAlert": "Réveillon: comércio fecha cedo; Silvesterpfad das 14h às 2h com revista nas entradas; a estação Stephansplatz do U-Bahn foi fechada a partir das 21h em 2025/26. Feiras abertas hoje: Schönbrunn (10h–19h), Belvedere (11h–17h, último dia) e Wintermarkt do Prater (12h–2h).",
+    "holidayAlert": "Réveillon com ÓPERA: Die Fledermaus na Volksoper às 19h (Galerie rechts, fila 3, lugares 6 e 7). Estar lá até 18h30: atrasados só entram nos intervalos, e casacos e mochilas vão para a chapelaria. Jantar ANTES, nas barracas do Silvesterpfad (14h–2h, com revista nas entradas). Comércio fecha cedo. Em 2025/26 a estação Stephansplatz do U-Bahn fechou a partir das 21h. Feiras abertas hoje: Schönbrunn (10h–19h), Belvedere (11h–17h, último dia) e Wintermarkt do Prater (12h–2h). Amanhã o trem sai às 06h38.",
     "items": [
       {
         "time": "09:30",
@@ -1229,11 +1243,32 @@ export const DAYS = [
         "description": "Silvesterpfad: aulas-relâmpago de valsa no Graben."
       },
       {
-        "time": "22:00",
+        "time": "16:30",
+        "placeId": "rathausplatz",
+        "priority": "FOOD",
+        "durationMin": 75,
+        "description": "Jantar cedo nas barracas do Silvesterpfad (Rathausplatz), antes da ópera."
+      },
+      {
+        "time": "18:00",
+        "placeId": "volksoper",
+        "priority": "LOGISTICS",
+        "durationMin": 30,
+        "description": "Ida para a Volksoper: a pé até Schottentor e bonde 40/41/42, ou U6 até Währinger Straße-Volksoper. Chegar até 18h30 para deixar casacos e mochilas na chapelaria."
+      },
+      {
+        "time": "19:00",
+        "placeId": "volksoper",
+        "priority": "MUST-SEE",
+        "durationMin": 175,
+        "description": "ÓPERA: Die Fledermaus, de Johann Strauss — a opereta clássica do Réveillon vienense (comprado; Galerie rechts, fila 3, lugares 6 e 7). Término previsto por volta de 22h (duração a confirmar)."
+      },
+      {
+        "time": "22:15",
         "placeId": "rathausplatz",
         "priority": "MUST-SEE",
-        "durationMin": 150,
-        "description": "Jantar nas barracas do Silvesterpfad e meia-noite no centro."
+        "durationMin": 120,
+        "description": "Volta ao centro (bonde até Schottentor e a pé) para o Silvesterpfad e a meia-noite. Depois, pensão: o trem de amanhã sai às 06h38."
       }
     ]
   },
@@ -2891,6 +2926,25 @@ export const PLACES = {
       "arquitetura"
     ]
   },
+  "volksoper": {
+    "name": "Volksoper Wien — Die Fledermaus (31/12, 19h)",
+    "city": "viena",
+    "category": "attraction",
+    "address": "Währinger Straße 78, 1090 Wien",
+    "lat": 48.224668,
+    "lng": 16.350235,
+    "osm": "way/23246713",
+    "hours": "31/12: Die Fledermaus às 19h. Atrasados só entram nos intervalos.",
+    "price": "€ 58 por pessoa (€ 116 os dois), já pago.",
+    "notes": "Pedido •••, em nome de quem fez a compra. Galerie rechts, fila (Reihe) 3, lugares (Platz) 6 e 7. Ingresso com código de barras: mostrar no celular ou impresso com o código legível. Não pode ser trocado nem devolvido. Casacos, bolsas, guarda-chuvas e mochilas vão obrigatoriamente para a chapelaria (Garderobe). Proibido fotografar ou filmar durante o espetáculo. Transporte: U6 até Währinger Straße-Volksoper, ou bondes 40/41/42 a partir de Schottentor.",
+    "verify": "Duração do espetáculo (guias falam em cerca de 2h50 com intervalos; conferir em volksoper.at) e linhas de transporte na noite de 31/12 (wienerlinien.at).",
+    "geocodeQuery": "Volksoper Wien",
+    "tags": [
+      "ópera",
+      "Réveillon",
+      "comprado"
+    ]
+  },
   "albertina": {
     "name": "Albertina",
     "city": "viena",
@@ -3621,10 +3675,20 @@ export const PURCHASES = [
   },
   {
     "id": "c-seguro",
-    "title": "Seguro-viagem (obrigatório na República Tcheca)",
-    "status": "pendente",
-    "ref": null,
-    "amount": null
+    "title": "Seguro-viagem Porto Seguro, Plano Europa (22/12/2026 a 04/01/2027)",
+    "status": "comprado",
+    "ref": "Apólice 18/•••",
+    "amount": null,
+    "action": "Central de emergência 24 h, em português: +55 (11) 3366-3330 (ligação a cobrar). Atende à exigência tcheca: despesas médicas € 30.000, regresso sanitário € 20.000, traslado de corpo € 20.000. Levar o voucher (PDF) de cada viajante no celular e impresso; ele pode ser pedido na entrada na República Tcheca."
+  },
+  {
+    "id": "c-opera",
+    "title": "Ópera: Die Fledermaus, Volksoper Wien (31/12, 19h)",
+    "status": "comprado",
+    "ref": "Volksoper •••",
+    "amount": "€ 116,00",
+    "placeId": "volksoper",
+    "action": "Galerie rechts, fila 3, lugares 6 e 7. Ingresso no celular ou impresso (código de barras legível). Não pode ser trocado nem devolvido."
   },
   {
     "id": "c-esim",
