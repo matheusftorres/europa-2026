@@ -3526,7 +3526,7 @@ export const PLACES = {
     "lat": 47.802651,
     "lng": 13.043771,
     "osm": "node/268243633",
-    "hours": "01/01: 12h–17h30.",
+    "hours": "Diariamente 9h–17h30, última entrada 30 min antes (folheto oficial da Salzburg Card 2026); em 01/01, 12h–17h30.",
     "price": "Incluída na Salzburg Card.",
     "verify": null,
     "geocodeQuery": "Mozart Wohnhaus Salzburg",
