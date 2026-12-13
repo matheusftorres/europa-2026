@@ -56,6 +56,16 @@ export const CATEGORIES = {
 
 export const CHANGELOG = [
   {
+    "version": 7,
+    "date": "2026-12-13",
+    "items": [
+      "Kutná Hora (28/12): horários de 2027 conferidos; ida no R41 direto 06h55 e volta pelo RegioJet R9 15h05.",
+      "Feiras confirmadas: Kampa (04/12–04/01), K&K Belvedere até 31/12 e Sternadvent em 01 e 02/01.",
+      "Salzburgo: Catacumbas em 01/01 e Residência de Mozart às 9h de 02/01, dentro das 24 h da Salzburg Card.",
+      "S-Bahn de Munique: sem obras anunciadas para 23/12 e 03/01."
+    ]
+  },
+  {
     "version": 6,
     "date": "2026-11-28",
     "items": [
@@ -293,7 +303,9 @@ export const CHRISTMAS_MARKETS = [
   },
   {
     "placeId": "sternadvent",
-    "visits": []
+    "visits": [
+      "2027-01-01"
+    ]
   }
 ];
 
@@ -412,8 +424,8 @@ export const CITIES = {
 };
 
 export const DATA_VERSION = {
-  "number": 6,
-  "updatedAt": "2026-11-28"
+  "number": 7,
+  "updatedAt": "2026-12-13"
 };
 
 export const DAYS = [
@@ -481,8 +493,8 @@ export const DAYS = [
         "placeId": "muc-aeroporto",
         "priority": "LOGISTICS",
         "durationMin": 60,
-        "description": "Pouso do voo AF1122 em MUC. S-Bahn até Hackerbrücke ou Donnersbergerbrücke e depois a pé.",
-        "verify": "Linha e horário noturno da S-Bahn (mvv-muenchen.de)."
+        "description": "Pouso do voo AF1122 em MUC. S-Bahn S1 ou S8 (a cada 20 min, cerca de 40 min) até Hackerbrücke ou Donnersbergerbrücke e depois a pé. Bilhete MVV para a zona do aeroporto (Airport-City-Day-Ticket ou bilhete simples) nas máquinas da estação ou no app MVV.",
+        "verify": "O MVV não anunciava obras no S-Bahn entre 20/12 e 05/01 (consulta em 13/12/2026). Conferir o horário exato no app MVV no dia."
       },
       {
         "time": "23:30",
@@ -786,8 +798,7 @@ export const DAYS = [
         "placeId": "malostranske-vanoce",
         "priority": "NICE-TO-HAVE",
         "durationMin": 20,
-        "description": "FEIRA DE NATAL: feirinha de Kampa, sob a Ponte Carlos (datas de 2026/27 a confirmar).",
-        "verify": "Funcionamento em 26/12/2026 (praha1.cz)."
+        "description": "FEIRA DE NATAL: feirinha de Kampa, sob a Ponte Carlos (04/12/2026 a 04/01/2027, a partir das 10h)."
       },
       {
         "time": "16:40",
@@ -922,18 +933,18 @@ export const DAYS = [
     "holidayAlert": "Ossuário com janela de entrada rígida: 09h25–09h40. Em Sedlec tudo fecha às 16h no inverno. Kutná Hora NÃO terá feira de Natal neste dia (em 2026 a feira da Palackého náměstí acontece só em 5, 12 e 19/12); a feira da noite é em Praga.",
     "items": [
       {
-        "time": "06:30",
+        "time": "06:15",
         "placeId": "admiral-botel",
         "priority": "LOGISTICS",
         "durationMin": 0,
         "description": "Saída para Praha hl.n. (bonde ou táxi, 15–20 min)."
       },
       {
-        "time": "07:08",
+        "time": "06:55",
         "placeId": "praha-hln",
         "priority": "LOGISTICS",
         "durationMin": 0,
-        "description": "Trem 07h08 → Kutná Hora hl.n. 08h10 (opção segura). Comprar no app PID Lítačka ou Můj vlak.",
+        "description": "Trem direto R41 (Sp 1505, ČD) 06h55 → Kutná Hora hl.n. 08h10, sem baldeação. Bilhete no dia pelo idos.cz ou app Můj vlak (169 Kč por pessoa na consulta de 13/12).",
         "trainId": "trem-2812-ida"
       },
       {
@@ -1000,12 +1011,12 @@ export const DAYS = [
         "description": "Catedral gótica de Santa Bárbara."
       },
       {
-        "time": "15:30",
-        "placeId": "praha-hln",
+        "time": "14:44",
+        "placeId": "kh-mesto",
         "priority": "LOGISTICS",
         "durationMin": 0,
-        "description": "Volta a Praga (trem entre 14h e 15h saindo de Kutná Hora).",
-        "verify": "Horário do trem de volta em 28/12 (cd.cz)."
+        "description": "Volta: trem local S28 14h44 → Kutná Hora hl.n. 14h52 → RegioJet R9 15h05 → Praha hl.n. 15h56. Comprar a conexão inteira no idos.cz (138 Kč por pessoa na consulta de 13/12). Bilhetes da ČD não valem no RegioJet.",
+        "trainId": "trem-2812-volta"
       },
       {
         "time": "17:00",
@@ -1180,8 +1191,7 @@ export const DAYS = [
         "placeId": "belvedere-superior",
         "priority": "MUST-SEE",
         "durationMin": 60,
-        "description": "FEIRA DE NATAL: K&K Weihnachtsmarkt diante do palácio, ao anoitecer, com as luzes refletidas no espelho d'água (30/12: 11h–21h).",
-        "verify": "Confirmar em kkweihnachtsmarkt.at que a feira acontecerá (há uma fonte não oficial falando em obras)."
+        "description": "FEIRA DE NATAL: K&K Weihnachtsmarkt diante do palácio, ao anoitecer, com as luzes refletidas no espelho d'água (30/12: 11h–21h)."
       },
       {
         "time": "17:30",
@@ -1327,63 +1337,77 @@ export const DAYS = [
         "time": "12:20",
         "placeId": "petersfriedhof",
         "priority": "MUST-SEE",
-        "durationMin": 20,
+        "durationMin": 15,
         "description": "Cemitério de São Pedro."
       },
       {
-        "time": "12:45",
+        "time": "12:35",
         "placeId": "kapitelplatz",
         "priority": "PHOTO-OP",
         "durationMin": 10,
         "description": "Kapitelplatz."
       },
       {
-        "time": "13:00",
+        "time": "12:45",
         "placeId": "domplatz",
         "priority": "FOOD",
         "durationMin": 45,
         "description": "FEIRA DE NATAL: Christkindlmarkt (último dia, 11h–18h) — almoço nas barracas."
       },
       {
-        "time": "13:50",
+        "time": "13:35",
+        "placeId": "katakomben-salzburg",
+        "priority": "NICE-TO-HAVE",
+        "durationMin": 25,
+        "description": "Catacumbas de São Pedro (Salzburg Card), de volta ao Cemitério de São Pedro, a 2 min da feira. Fecham das 12h30 às 13h."
+      },
+      {
+        "time": "14:05",
         "placeId": "salzburger-dom",
         "priority": "MUST-SEE",
         "durationMin": 25,
         "description": "Catedral."
       },
       {
-        "time": "14:20",
+        "time": "14:35",
         "placeId": "getreidegasse",
         "priority": "MUST-SEE",
-        "durationMin": 20,
-        "description": "Rua das placas de ferro forjado. No nº 34 fica a entrada do Sternadvent (abertura em 01/01 a confirmar)."
+        "durationMin": 10,
+        "description": "Rua das placas de ferro forjado."
       },
       {
         "time": "14:45",
+        "placeId": "sternadvent",
+        "priority": "NICE-TO-HAVE",
+        "durationMin": 10,
+        "description": "FEIRA DE NATAL: Sternadvent (Wintermarkt), feira de artesanato nas arcadas da Getreidegasse 34 (01/01: 11h–18h)."
+      },
+      {
+        "time": "15:00",
         "placeId": "mozart-geburtshaus",
         "priority": "MUST-SEE",
-        "durationMin": 60,
+        "durationMin": 55,
         "description": "Casa Natal de Mozart (Salzburg Card)."
       },
       {
-        "time": "15:50",
+        "time": "16:00",
         "placeId": "staatsbruecke",
         "priority": "PHOTO-OP",
         "durationMin": 10,
         "description": "Vista do rio Salzach."
       },
       {
-        "time": "16:05",
+        "time": "16:15",
         "placeId": "mirabell",
         "priority": "MUST-SEE",
         "durationMin": 25,
         "description": "Jardins de Mirabell no fim da tarde, com a Fortaleza ao fundo. (A Residência de Mozart, em frente, fica como opcional: última entrada por volta de 17h.)"
       },
       {
-        "time": "16:45",
+        "time": "16:50",
         "placeId": "domplatz",
         "priority": "MUST-SEE",
-        "durationMin": 75,
+        "durationMin": 70,
         "description": "FEIRA DE NATAL: volta ao Christkindlmarkt já iluminado para a última hora da feira (fecha às 18h). Última feira da viagem."
       },
       {
@@ -1401,28 +1425,28 @@ export const DAYS = [
     "city": "munique",
     "title": "Salzburgo → Munique",
     "baseHotel": "europaeischer-hof",
-    "holidayAlert": "Residenz de Munique: última entrada às 16h — por isso o trem das 12h05. Sem feiras de Natal hoje: o Christkindlmarkt de Salzburgo terminou em 01/01 e os de Munique em 24/12 (o Sternadvent de Salzburgo tem abertura em 02/01 a confirmar).",
+    "holidayAlert": "Residenz de Munique: última entrada às 16h — por isso o trem das 12h05. A Salzburg Card vale 24 h corridas: se foi ativada às 10h de 01/01, vale até as 10h de hoje (Residência de Mozart às 9h). Sem feiras de Natal em Munique; em Salzburgo só o Sternadvent (11h–18h).",
     "items": [
       {
         "time": "09:00",
-        "placeId": "universitaetsplatz",
+        "placeId": "mozart-wohnhaus",
         "priority": "NICE-TO-HAVE",
-        "durationMin": 45,
-        "description": "Grünmarkt (sábado) e Getreidegasse com lojas abertas. Se a Fortaleza estava fechada em 01/01, ela vem para cá."
+        "durationMin": 50,
+        "description": "Residência de Mozart (abre às 9h), ainda dentro das 24 h da Salzburg Card ativada por volta das 10h de 01/01: entrar ANTES do horário de ativação. Ônibus até o centro também cobertos pelo cartão."
       },
       {
         "time": "10:00",
+        "placeId": "universitaetsplatz",
+        "priority": "NICE-TO-HAVE",
+        "durationMin": 30,
+        "description": "Grünmarkt (sábado) e Getreidegasse com as lojas abertas. Sternadvent aberto a partir das 11h (01 e 02/01: 11h–18h)."
+      },
+      {
+        "time": "10:35",
         "placeId": "cafe-fuerst",
         "priority": "FOOD",
         "durationMin": 20,
         "description": "Mozartkugel original."
-      },
-      {
-        "time": "10:30",
-        "placeId": "kapuzinerberg",
-        "priority": "PHOTO-OP",
-        "durationMin": 30,
-        "description": "Mirante do Kapuzinerberg (opcional)."
       },
       {
         "time": "11:00",
@@ -1497,7 +1521,7 @@ export const DAYS = [
         "priority": "LOGISTICS",
         "durationMin": 40,
         "description": "S-Bahn S1 ou S8 até o aeroporto.",
-        "verify": "Horário de domingo (mvv-muenchen.de)."
+        "verify": "O MVV não anunciava obras no S-Bahn entre 20/12 e 05/01 (consulta em 13/12/2026). Conferir o horário exato no app MVV no dia."
       },
       {
         "time": "10:05",
@@ -2415,18 +2439,18 @@ export const PLACES = {
     "lat": 50.086789,
     "lng": 14.408456,
     "osm": "way/4819570",
-    "hours": "Edição 2025/26: diariamente 10h–21h.",
+    "hours": "2026/27: diariamente a partir das 10h (fechamento às 20h ou 21h, conforme a fonte).",
     "notes": "Feira pequena e tranquila da Malá Strana, entre o Moldava e o canal Čertovka, ao pé da Ponte Carlos.",
     "xmas": {
       "event": "Malostranské Vánoce na Kampě",
-      "season": "2026/27 não publicado (2025/26: 03/12/2025 – 04/01/2026)",
-      "hours": "2025/26: diariamente 10h–21h.",
+      "season": "04/12/2026 – 04/01/2027",
+      "hours": "Diariamente a partir das 10h; fechamento às 20h ou 21h (fontes divergem).",
       "onTrip": {
-        "2026-12-26": "provável 10h–21h (a confirmar)"
+        "2026-12-26": "10h–20h (pelo menos)"
       },
-      "source": "https://www.praha1.cz/udalosti/slavnostni-rozsviceni-vanocniho-stromu-a-mikulas-na-kampe/"
+      "source": "https://www.kudyznudy.cz/akce/vanoce-na-kampe"
     },
-    "verify": "Datas e horário de 2026/27 ainda não publicados (praha1.cz). A árvore de Kampa será acesa em 05/12/2026, às 17h.",
+    "verify": null,
     "geocodeQuery": "Na Kampě, Praha",
     "tags": [
       "feira de natal",
@@ -3069,9 +3093,9 @@ export const PLACES = {
         "2026-12-30": "11h–21h",
         "2026-12-31": "11h–17h"
       },
-      "source": "https://www.wien.info/en/now-on/events/kk-christmas-market-1135290"
+      "source": "https://www.wien.gv.at/veranstaltungen/k-k-weihnachtsmarkt-belvedere"
     },
-    "verify": "Feira: a lista oficial da prefeitura (Rathauskorrespondenz de 29/10/2026) e o wien.info confirmam 20/11–31/12, mas um guia não oficial (city-walks.info) diz que não haverá feira por obras. Conferir em kkweihnachtsmarkt.at perto da data.",
+    "verify": null,
     "geocodeQuery": "Oberes Belvedere Wien",
     "tags": [
       "museu",
@@ -3443,19 +3467,19 @@ export const PLACES = {
     "lat": 47.800032,
     "lng": 13.041648,
     "osm": "node/814204448",
-    "hours": "Texto oficial: 1 a 6/01, 11h–18h. A lista de datas do mesmo anúncio não inclui 01 e 02/01.",
+    "hours": "01 e 02/01: 11h–18h.",
     "notes": "Feira de artesanato nas arcadas entre a Getreidegasse e a Griesgasse. O pino marca a entrada pela Getreidegasse 34.",
     "xmas": {
       "event": "Sternadvent mit Wintermarkt",
       "season": "19/11/2026 – 06/01/2027 (com interrupções)",
       "hours": "Dom–qui 11h–19h; sex–sáb 11h–20h30; 24 e 31/12 10h–15h; 1 a 6/01 11h–18h.",
       "onTrip": {
-        "2027-01-01": "a confirmar",
-        "2027-01-02": "a confirmar"
+        "2027-01-01": "11h–18h",
+        "2027-01-02": "11h–18h"
       },
-      "source": "https://www.salzburg.info/de/veranstaltungen/veranstaltungskalender/sternadvent-mit-wintermarkt_event_42164538"
+      "source": "https://www.salzburg.info/en/events/events-calendar/stern-advent-market-winter-market_event_42164489"
     },
-    "verify": "O anúncio no salzburg.info informa \"1.–6.1.: 11–18 Uhr\", mas a lista de datas pula de 31/12 para 03/01. Confirmar se abre em 01 e 02/01.",
+    "verify": null,
     "geocodeQuery": "Getreidegasse 34, Salzburg",
     "tags": [
       "feira de natal",
@@ -3598,6 +3622,24 @@ export const PLACES = {
       "comida típica",
       "Bosna"
     ]
+  },
+  "katakomben-salzburg": {
+    "name": "Catacumbas de São Pedro (Katakomben)",
+    "city": "salzburgo",
+    "category": "attraction",
+    "address": "Petersfriedhof (Cemitério de São Pedro), Sankt-Peter-Bezirk, 5020 Salzburg",
+    "lat": 47.796652,
+    "lng": 13.044588,
+    "osm": "node/1396344740",
+    "hours": "Out–abr: 10h–12h30 e 13h–17h (folheto oficial da Salzburg Card 2026).",
+    "price": "Incluídas na Salzburg Card.",
+    "notes": "Capelas escavadas na rocha do Mönchsberg, com entrada pelo Cemitério de São Pedro. Escadas íngremes.",
+    "verify": null,
+    "geocodeQuery": "Katakomben Salzburg",
+    "tags": [
+      "Salzburg Card",
+      "história"
+    ]
   }
 };
 
@@ -3671,7 +3713,7 @@ export const PURCHASES = [
     "ref": null,
     "amount": "€ 70,00",
     "placeId": "hohensalzburg",
-    "action": "Comprar nesta semana em salzburg.info (cancelamento grátis até 31/12, 23h59)"
+    "action": "Comprar em salzburg.info (cancelamento grátis até 31/12, 23h59). Vale 24 h corridas: ativada às 10h de 01/01, cobre a Fortaleza, as Catacumbas e a Casa Natal de Mozart em 01/01 e a Residência de Mozart às 9h de 02/01."
   },
   {
     "id": "c-seguro",
@@ -3706,10 +3748,11 @@ export const PURCHASES = [
   },
   {
     "id": "c-pid",
-    "title": "Bilhetes PID Praga e trem de Kutná Hora (app PID Lítačka)",
+    "title": "Bilhetes PID em Praga e trens de Kutná Hora (28/12)",
     "status": "comprar-no-dia",
     "ref": null,
-    "amount": null
+    "amount": null,
+    "action": "Ida: R41 06h55 (ČD), 169 Kč por pessoa. Volta: S28 + RegioJet R9 15h05, 138 Kč por pessoa. Comprar no dia pelo idos.cz; bilhetes da ČD não valem no RegioJet."
   },
   {
     "id": "c-rer-paris",
@@ -3801,28 +3844,73 @@ export const TRAINS = [
     "from": "praha-hln",
     "to": "kh-hlavni",
     "status": "comprar-no-dia",
-    "operator": "ČD / PID (trem R9)",
+    "operator": "ČD (R41 e EC) e RegioJet (R9)",
     "booking": null,
     "legs": [
       {
-        "train": "Opção segura",
+        "train": "R41 (Sp 1505) — recomendado",
+        "dep": "06:55",
+        "from": "Praha hl.n.",
+        "arr": "08:10",
+        "to": "Kutná Hora hl.n.",
+        "note": "Direto, ČD"
+      },
+      {
+        "train": "R9 (R 1405 RegioJet)",
+        "dep": "07:02",
+        "from": "Praha hl.n.",
+        "arr": "07:55",
+        "to": "Kutná Hora hl.n.",
+        "note": "Direto; só bilhete RegioJet (119 Kč)"
+      },
+      {
+        "train": "EC 123 + R41",
         "dep": "07:08",
         "from": "Praha hl.n.",
         "arr": "08:10",
         "to": "Kutná Hora hl.n.",
-        "note": "1 baldeação"
+        "note": "Baldeação em Kolín (07h49 → 08h00)"
       },
       {
-        "train": "Opção direta",
+        "train": "R41 (Sp 1509)",
         "dep": "07:55",
         "from": "Praha hl.n.",
         "arr": "09:10",
-        "to": "Kutná Hora hl.n."
+        "to": "Kutná Hora hl.n.",
+        "note": "Direto; só 15 min de folga para o Ossuário"
       }
     ],
-    "price": "Bilhete PID (app PID Lítačka) ou ČD (app Můj vlak), no dia",
+    "price": "169 Kč por pessoa no R41 (ČD); 119 Kč no R9 (RegioJet) — consulta de 13/12/2026",
     "seats": "Sem reserva",
-    "notes": "Janela de entrada do Ossuário: 09h25–09h40. Horários de 2027 [VERIFICAÇÃO NECESSÁRIA: cd.cz]."
+    "notes": "Quadro de horários 2027 conferido no IDOS em 13/12/2026. Desde 13/12/2026 a linha R9 é da RegioJet: bilhetes e descontos da ČD não valem nela. Janela do Ossuário: 09h25–09h40."
+  },
+  {
+    "id": "trem-2812-volta",
+    "date": "2026-12-28",
+    "from": "kh-mesto",
+    "to": "praha-hln",
+    "status": "comprar-no-dia",
+    "operator": "ČD (S28) e RegioJet (R9)",
+    "booking": null,
+    "legs": [
+      {
+        "train": "S28 (Os 19216)",
+        "dep": "14:44",
+        "from": "Kutná Hora město",
+        "arr": "14:52",
+        "to": "Kutná Hora hl.n."
+      },
+      {
+        "train": "R9 (R 1422 RegioJet)",
+        "dep": "15:05",
+        "from": "Kutná Hora hl.n.",
+        "arr": "15:56",
+        "to": "Praha hl.n."
+      }
+    ],
+    "price": "138 Kč por pessoa (conexão completa no idos.cz, consulta de 13/12/2026)",
+    "seats": "Sem reserva",
+    "notes": "Alternativa só ČD, saindo de Kutná Hora hl.n.: S20 14h14 → Kolín → R41 14h32 → Praha hl.n. 15h33. O RegioJet R9 sai de Kutná Hora hl.n. de hora em hora (:05)."
   },
   {
     "id": "trem-0101",
