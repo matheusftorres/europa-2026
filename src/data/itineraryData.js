@@ -56,6 +56,15 @@ export const CATEGORIES = {
 
 export const CHANGELOG = [
   {
+    "version": 8,
+    "date": "2026-12-26",
+    "items": [
+      "CORREÇÃO (26/12): a Catedral de São Vito só abre às 12h30 e vai até as 17h (última entrada 16h40). O roteiro dizia o contrário.",
+      "Nova ordem do dia: Palácio Real, São Jorge e Viela Dourada de manhã; Catedral às 12h30, depois da troca da guarda.",
+      "Edifícios históricos do Castelo: 9h–17h (site oficial, conferido em 26/12)."
+    ]
+  },
+  {
     "version": 7,
     "date": "2026-12-13",
     "items": [
@@ -424,8 +433,8 @@ export const CITIES = {
 };
 
 export const DATA_VERSION = {
-  "number": 7,
-  "updatedAt": "2026-12-13"
+  "number": 8,
+  "updatedAt": "2026-12-26"
 };
 
 export const DAYS = [
@@ -707,70 +716,70 @@ export const DAYS = [
     "city": "praga",
     "title": "Praga — Castelo e Malá Strana",
     "baseHotel": "admiral-botel",
-    "holidayAlert": "Catedral de São Vito fechada para turistas das 12h30 às 16h (serviço religioso): visitar às 9h.",
+    "holidayAlert": "Catedral de São Vito: hoje SÓ ABRE às 12h30 e vai até as 17h (última entrada 16h40). Fazer os outros edifícios do Castelo de manhã.",
     "items": [
       {
-        "time": "08:20",
+        "time": "09:15",
         "placeId": "admiral-botel",
         "priority": "LOGISTICS",
         "durationMin": 0,
         "description": "Saída a pé (30–40 min) ou bonde 22 até Pražský hrad."
       },
       {
-        "time": "09:00",
-        "placeId": "katedrala-vita",
-        "priority": "MUST-SEE",
-        "durationMin": 50,
-        "description": "Primeira visita do dia, antes do fechamento das 12h30."
-      },
-      {
-        "time": "09:55",
+        "time": "10:00",
         "placeId": "stary-kralovsky-palac",
         "priority": "MUST-SEE",
-        "durationMin": 30,
-        "description": "Salão Vladislav."
+        "durationMin": 40,
+        "description": "Primeira visita do dia: Salão Vladislav (abre às 9h)."
       },
       {
-        "time": "10:30",
+        "time": "10:45",
         "placeId": "bazilika-jiri",
         "priority": "MUST-SEE",
-        "durationMin": 20,
+        "durationMin": 15,
         "description": "Basílica românica."
       },
       {
-        "time": "10:50",
+        "time": "11:00",
+        "placeId": "zlata-ulicka",
+        "priority": "MUST-SEE",
+        "durationMin": 30,
+        "description": "Casinhas coloridas e Torre Daliborka."
+      },
+      {
+        "time": "11:30",
         "placeId": "vanocni-putovani-hrad",
         "priority": "MUST-SEE",
         "durationMin": 25,
         "description": "NATAL NO CASTELO: árvore de Natal da Jiřské náměstí e presépios junto à Catedral (Vánoční putování, gratuito, 10h–18h)."
       },
       {
-        "time": "11:15",
-        "placeId": "zlata-ulicka",
-        "priority": "MUST-SEE",
-        "durationMin": 40,
-        "description": "Casinhas coloridas e Torre Daliborka."
-      },
-      {
         "time": "12:00",
         "placeId": "prazsky-hrad",
         "priority": "PHOTO-OP",
-        "durationMin": 20,
+        "durationMin": 15,
         "description": "Troca da guarda no 1º pátio (com fanfarra às 12h)."
       },
       {
-        "time": "13:30",
+        "time": "12:15",
+        "placeId": "katedrala-vita",
+        "priority": "MUST-SEE",
+        "durationMin": 65,
+        "description": "Entrar na fila: a Catedral abre às 12h30 hoje (até 17h, última entrada 16h40). Depois, almoço."
+      },
+      {
+        "time": "14:10",
         "placeId": "loreta",
         "priority": "PHOTO-OP",
-        "durationMin": 20,
+        "durationMin": 15,
         "description": "Santuário barroco (após o almoço)."
       },
       {
-        "time": "14:00",
+        "time": "14:30",
         "placeId": "strahov",
         "priority": "NICE-TO-HAVE",
-        "durationMin": 45,
-        "description": "Mosteiro e mirante sobre a cidade."
+        "durationMin": 25,
+        "description": "Mirante sobre a cidade. Pular se estiverem atrasados: São Nicolau só recebe até 15h45."
       },
       {
         "time": "15:00",
@@ -784,7 +793,7 @@ export const DAYS = [
         "placeId": "mikulas-mala-strana",
         "priority": "MUST-SEE",
         "durationMin": 30,
-        "description": "Interior barroco."
+        "description": "Interior barroco. Entrar até 15h45 (fecha às 16h)."
       },
       {
         "time": "16:00",
@@ -2241,7 +2250,7 @@ export const PLACES = {
     "lat": 50.090811,
     "lng": 14.400522,
     "osm": "way/1568419131",
-    "hours": "Interiores: 9h–16h (última entrada 15h40). Áreas abertas: 6h–22h. Fechado em 24/12.",
+    "hours": "Edifícios históricos: 9h–17h (hrad.cz, conferido em 26/12). Catedral em 26/12: só das 12h30 às 17h. Áreas abertas: 6h–22h. Fechado em 24/12.",
     "price": "Circuito principal: 450 CZK por pessoa (reservado via GetYourGuide).",
     "notes": "Reserva •••, 2 adultos, 26/12, válida por 2 dias seguidos.",
     "verify": null,
@@ -2259,7 +2268,7 @@ export const PLACES = {
     "lat": 50.090864,
     "lng": 14.400571,
     "osm": "way/1568419039",
-    "hours": "Fechada para turistas em 26/12 das 12h30 às 16h (serviço religioso).",
+    "hours": "26/12: 12h30–17h (última entrada 16h40), conforme hrad.cz.",
     "verify": null,
     "geocodeQuery": "Katedrála svatého Víta",
     "tags": [
