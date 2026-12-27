@@ -56,6 +56,15 @@ export const CATEGORIES = {
 
 export const CHANGELOG = [
   {
+    "version": 9,
+    "date": "2026-12-27",
+    "items": [
+      "27/12 reordenado: torre do Relógio às 9h (50% de desconto na primeira hora), bairro judeu depois dos apóstolos das 10h.",
+      "Igreja de Týn: aos domingos de inverno só abre das 10h30 às 12h.",
+      "Novo: Cabeça do Kafka às 17h, com trajetos de metrô para Vyšehrad e a volta ao botel."
+    ]
+  },
+  {
     "version": 8,
     "date": "2026-12-26",
     "items": [
@@ -433,8 +442,8 @@ export const CITIES = {
 };
 
 export const DATA_VERSION = {
-  "number": 8,
-  "updatedAt": "2026-12-26"
+  "number": 9,
+  "updatedAt": "2026-12-27"
 };
 
 export const DAYS = [
@@ -841,53 +850,53 @@ export const DAYS = [
     "holidayAlert": null,
     "items": [
       {
-        "time": "08:00",
+        "time": "08:30",
         "placeId": "karluv-most",
         "priority": "PHOTO-OP",
-        "durationMin": 30,
-        "description": "Ponte Carlos quase vazia ao nascer do sol."
+        "durationMin": 20,
+        "description": "Ponte Carlos cedo, ainda vazia, no sentido da Cidade Velha. Às 8h50, seguir pela Karlova até a praça (10 min)."
       },
       {
-        "time": "08:45",
+        "time": "09:00",
+        "placeId": "orloj",
+        "priority": "MUST-SEE",
+        "durationMin": 65,
+        "description": "Torre da Prefeitura Antiga: comprar na bilheteria antes das 10h (50% na primeira hora; elevador à parte, 100 CZK). Descer até 9h55 para ver os apóstolos às 10h, da praça."
+      },
+      {
+        "time": "10:15",
         "placeId": "parizska",
         "priority": "PHOTO-OP",
         "durationMin": 15,
         "description": "Bairro judeu a pé, só por fora (sem entrada no museu)."
       },
       {
-        "time": "09:00",
+        "time": "10:30",
         "placeId": "staronova-synagoga",
         "priority": "PHOTO-OP",
         "durationMin": 10,
         "description": "Fachada da Sinagoga Velha-Nova."
       },
       {
-        "time": "09:15",
+        "time": "10:40",
         "placeId": "stary-zidovsky-hrbitov",
         "priority": "PHOTO-OP",
         "durationMin": 10,
         "description": "Muro do Antigo Cemitério Judaico."
       },
       {
-        "time": "09:30",
+        "time": "10:50",
         "placeId": "spanelska-synagoga",
         "priority": "PHOTO-OP",
         "durationMin": 10,
         "description": "Fachada mourisca da Sinagoga Espanhola."
       },
       {
-        "time": "10:00",
-        "placeId": "orloj",
-        "priority": "MUST-SEE",
-        "durationMin": 60,
-        "description": "Relógio Astronômico e torre da Prefeitura Antiga."
-      },
-      {
-        "time": "11:05",
+        "time": "11:10",
         "placeId": "tyn",
         "priority": "MUST-SEE",
         "durationMin": 20,
-        "description": "Igreja de Týn."
+        "description": "Igreja de Týn: hoje só até as 12h. Entrada pela passagem no nº 14 da praça."
       },
       {
         "time": "11:35",
@@ -911,25 +920,46 @@ export const DAYS = [
         "description": "Almoço: svíčková e cerveja de tanque."
       },
       {
-        "time": "13:45",
+        "time": "14:00",
         "placeId": "vysehrad",
         "priority": "NICE-TO-HAVE",
-        "durationMin": 120,
-        "description": "Metrô C até Vyšehrad: fortaleza, cemitério e vista do rio, antes de escurecer. Alternativa: colina de Petřín."
+        "durationMin": 110,
+        "description": "Sair do Lokál às 13h30: metrô B em Náměstí Republiky (sentido Černý Most), trocar em Florenc para a linha C (sentido Háje) e descer em Vyšehrad. Fortaleza, cemitério e vista do rio."
       },
       {
-        "time": "16:30",
+        "time": "16:10",
+        "placeId": "narodni-muzeum",
+        "priority": "PHOTO-OP",
+        "durationMin": 40,
+        "description": "Às 15h50, metrô C em Vyšehrad (sentido Letňany) até Muzeum. Museu Nacional por fora e descida da Praça Venceslau ao anoitecer."
+      },
+      {
+        "time": "16:55",
+        "placeId": "hlava-kafky",
+        "priority": "PHOTO-OP",
+        "durationMin": 15,
+        "description": "Cabeça do Kafka: deve girar às 17h em ponto."
+      },
+      {
+        "time": "17:15",
         "placeId": "vaclavske-namesti",
         "priority": "MUST-SEE",
-        "durationMin": 75,
-        "description": "FEIRA DE NATAL: metrô C até Muzeum e descida da Praça Venceslau ao anoitecer até a feira, na parte baixa; jantar nas barracas."
+        "durationMin": 60,
+        "description": "FEIRA DE NATAL: Praça Venceslau, na parte baixa; jantar nas barracas."
       },
       {
-        "time": "18:00",
+        "time": "18:30",
         "placeId": "staromestske-namesti",
         "priority": "NICE-TO-HAVE",
         "durationMin": 60,
         "description": "FEIRA DE NATAL: mais uma volta pela Cidade Velha iluminada (svařák e trdelník)."
+      },
+      {
+        "time": "19:45",
+        "placeId": "admiral-botel",
+        "priority": "LOGISTICS",
+        "durationMin": 0,
+        "description": "Volta: metrô B de Můstek até Anděl (sentido Zličín) ou bonde 5 até Zborovská. Comprar hoje os trens de Kutná Hora: amanhã a saída é às 6h15."
       }
     ]
   },
@@ -2235,6 +2265,8 @@ export const PLACES = {
     "lat": 50.087721,
     "lng": 14.422695,
     "osm": "way/379512802",
+    "hours": "Dez–fev: ter–qui e sáb 10h–13h e 15h–17h; sex 10h–13h e 15h30–17h; dom 10h30–12h; fechada às segundas (prague.eu). Sem visita durante as missas.",
+    "price": "Gratuita; doação sugerida de 50 CZK.",
     "verify": null,
     "geocodeQuery": "Kostel Matky Boží před Týnem",
     "tags": [
@@ -2595,6 +2627,23 @@ export const PLACES = {
     "tags": [
       "feira de natal",
       "praça"
+    ]
+  },
+  "hlava-kafky": {
+    "name": "Cabeça do Kafka (David Černý)",
+    "city": "praga",
+    "category": "attraction",
+    "address": "Charvátova, 110 00 Praha 1 (junto ao shopping Quadrio)",
+    "lat": 50.08166,
+    "lng": 14.42082,
+    "hours": "Gira uma vez por hora, das 8h às 19h.",
+    "price": "Gratuita.",
+    "notes": "Escultura de 42 camadas móveis de aço inox, com 10,6 m de altura. Acima do metrô Národní třída.",
+    "verify": "Horário publicado antes da reforma da escultura: pode ter mudado.",
+    "geocodeQuery": "Hlava Franze Kafky Praha",
+    "tags": [
+      "escultura",
+      "gratuito"
     ]
   },
   "narodni-muzeum": {
