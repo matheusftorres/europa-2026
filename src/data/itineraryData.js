@@ -56,6 +56,14 @@ export const CATEGORIES = {
 
 export const CHANGELOG = [
   {
+    "version": 12,
+    "date": "2026-12-28",
+    "items": [
+      "Café Central de volta: 31/12 às 11h35 (reaberto em dezembro de 2026, depois da reforma).",
+      "31/12: Demel às 12h40, para levar; Stephansdom às 13h, com o interior primeiro e as torres depois."
+    ]
+  },
+  {
     "version": 11,
     "date": "2026-12-28",
     "items": [
@@ -460,7 +468,7 @@ export const CITIES = {
 };
 
 export const DATA_VERSION = {
-  "number": 11,
+  "number": 12,
   "updatedAt": "2026-12-28"
 };
 
@@ -1296,21 +1304,28 @@ export const DAYS = [
         "description": "Michaelerplatz e fachada da Escola de Equitação."
       },
       {
-        "time": "11:40",
+        "time": "11:35",
+        "placeId": "cafe-central",
+        "priority": "FOOD",
+        "durationMin": 60,
+        "description": "Café e almoço leve no salão histórico, a 5 min da Michaelerplatz. Costuma ter fila: se passar de 30 min, seguir para o Demel."
+      },
+      {
+        "time": "12:40",
         "placeId": "demel",
         "priority": "FOOD",
-        "durationMin": 30,
-        "description": "Doces no Kohlmarkt."
+        "durationMin": 15,
+        "description": "Doces para levar, no Kohlmarkt, a caminho da Stephansdom."
       },
       {
-        "time": "12:30",
+        "time": "13:00",
         "placeId": "stephansdom",
         "priority": "MUST-SEE",
-        "durationMin": 60,
-        "description": "Primeiro as torres (abertas 9h–18h); o interior com ingresso reabre às 13h (visitação fecha das 11h30 às 13h)."
+        "durationMin": 65,
+        "description": "Primeiro o interior com ingresso (reabre às 13h); depois, as torres (abertas 9h–18h)."
       },
       {
-        "time": "14:00",
+        "time": "14:15",
         "placeId": "graben",
         "priority": "MUST-SEE",
         "durationMin": 120,
@@ -3389,7 +3404,8 @@ export const PLACES = {
     "lat": 48.210367,
     "lng": 16.365387,
     "osm": "node/319734659",
-    "verify": "Horário nos feriados.",
+    "hours": "Seg–sáb 8h–22h; dom e feriados 10h–22h.",
+    "verify": "Horário especial de 31/12.",
     "geocodeQuery": "Café Central Wien",
     "tags": [
       "café",
