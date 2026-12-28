@@ -56,6 +56,14 @@ export const CATEGORIES = {
 
 export const CHANGELOG = [
   {
+    "version": 13,
+    "date": "2026-12-28",
+    "items": [
+      "31/12: café da manhã no Café Central às 8h, na abertura (sem mesas para reserva online).",
+      "31/12: Demel volta às 11h40 e Stephansdom às 12h30, com as torres primeiro."
+    ]
+  },
+  {
     "version": 12,
     "date": "2026-12-28",
     "items": [
@@ -468,7 +476,7 @@ export const CITIES = {
 };
 
 export const DATA_VERSION = {
-  "number": 12,
+  "number": 13,
   "updatedAt": "2026-12-28"
 };
 
@@ -1283,6 +1291,20 @@ export const DAYS = [
     "holidayAlert": "Réveillon com ÓPERA: Die Fledermaus na Volksoper às 19h (Galerie rechts, fila 3, lugares 6 e 7). Estar lá até 18h30: atrasados só entram nos intervalos, e casacos e mochilas vão para a chapelaria. Jantar ANTES, nas barracas do Silvesterpfad (14h–2h, com revista nas entradas). Comércio fecha cedo. Em 2025/26 a estação Stephansplatz do U-Bahn fechou a partir das 21h. Feiras abertas hoje: Schönbrunn (10h–19h), Belvedere (11h–17h, último dia) e Wintermarkt do Prater (12h–2h). Amanhã o trem sai às 06h38.",
     "items": [
       {
+        "time": "07:30",
+        "placeId": "wienderland",
+        "priority": "LOGISTICS",
+        "durationMin": 0,
+        "description": "Saída: U3 (sentido Simmering) de Zieglergasse até Herrengasse, 3 paradas."
+      },
+      {
+        "time": "08:00",
+        "placeId": "cafe-central",
+        "priority": "FOOD",
+        "durationMin": 75,
+        "description": "Café da manhã no salão histórico. Chegar às 7h50, antes de abrir: sem reserva, por ordem de chegada. Sair às 9h15 para a Hofburg, a 5 min a pé."
+      },
+      {
         "time": "09:30",
         "placeId": "hofburg-sisi",
         "priority": "MUST-SEE",
@@ -1304,28 +1326,21 @@ export const DAYS = [
         "description": "Michaelerplatz e fachada da Escola de Equitação."
       },
       {
-        "time": "11:35",
-        "placeId": "cafe-central",
-        "priority": "FOOD",
-        "durationMin": 60,
-        "description": "Café e almoço leve no salão histórico, a 5 min da Michaelerplatz. Costuma ter fila: se passar de 30 min, seguir para o Demel."
-      },
-      {
-        "time": "12:40",
+        "time": "11:40",
         "placeId": "demel",
         "priority": "FOOD",
-        "durationMin": 15,
-        "description": "Doces para levar, no Kohlmarkt, a caminho da Stephansdom."
+        "durationMin": 30,
+        "description": "Doces no Kohlmarkt."
       },
       {
-        "time": "13:00",
+        "time": "12:30",
         "placeId": "stephansdom",
         "priority": "MUST-SEE",
-        "durationMin": 65,
-        "description": "Primeiro o interior com ingresso (reabre às 13h); depois, as torres (abertas 9h–18h)."
+        "durationMin": 60,
+        "description": "Primeiro as torres (abertas 9h–18h); o interior com ingresso reabre às 13h (visitação fecha das 11h30 às 13h)."
       },
       {
-        "time": "14:15",
+        "time": "14:00",
         "placeId": "graben",
         "priority": "MUST-SEE",
         "durationMin": 120,
