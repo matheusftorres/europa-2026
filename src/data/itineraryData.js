@@ -56,6 +56,15 @@ export const CATEGORIES = {
 
 export const CHANGELOG = [
   {
+    "version": 10,
+    "date": "2026-12-28",
+    "items": [
+      "Feira do Prater passou de 29/12 para 30/12, às 17h45, depois da feira do Belvedere.",
+      "29/12: volta à pensão até 18h25; trajetos de bonde (Praga) e ônibus 13A (Viena).",
+      "30/12: Café Central saiu do roteiro para dar lugar ao Prater."
+    ]
+  },
+  {
     "version": 9,
     "date": "2026-12-27",
     "items": [
@@ -298,7 +307,7 @@ export const CHRISTMAS_MARKETS = [
   {
     "placeId": "wintermarkt-prater",
     "visits": [
-      "2026-12-29"
+      "2026-12-30"
     ]
   },
   {
@@ -442,8 +451,8 @@ export const CITIES = {
 };
 
 export const DATA_VERSION = {
-  "number": 9,
-  "updatedAt": "2026-12-27"
+  "number": 10,
+  "updatedAt": "2026-12-28"
 };
 
 export const DAYS = [
@@ -1089,11 +1098,11 @@ export const DAYS = [
     "holidayAlert": "Janela de entrada da pensão: só das 14h às 18h. Em Viena, a maioria das feiras fecha em 23 ou 26/12; continuam abertas nestes dias Schönbrunn, Belvedere e o Wintermarkt do Prater.",
     "items": [
       {
-        "time": "08:45",
+        "time": "08:20",
         "placeId": "admiral-botel",
         "priority": "LOGISTICS",
         "durationMin": 0,
-        "description": "Check-out e ida para Praha hl.n."
+        "description": "Check-out e ida para Praha hl.n.: bonde 5 às 08h34 em Zborovská até Jindřišská e 7 min a pé (ou metrô B + C por Florenc)."
       },
       {
         "time": "09:36",
@@ -1108,7 +1117,7 @@ export const DAYS = [
         "placeId": "wien-hbf",
         "priority": "LOGISTICS",
         "durationMin": 0,
-        "description": "Chegada; U-Bahn até a pensão. Comprar o 7 Tage WIEN digital (€ 25,20 por pessoa) no app WienMobil."
+        "description": "Chegada; ônibus 13A de Hauptbahnhof até Esterházygasse (21 min até a pensão). Comprar o 7 Tage WIEN digital (€ 25,20 por pessoa) no app WienMobil."
       },
       {
         "time": "14:15",
@@ -1125,53 +1134,53 @@ export const DAYS = [
         "description": "Mercado a pé da pensão."
       },
       {
-        "time": "15:50",
+        "time": "15:45",
         "placeId": "secession",
         "priority": "PHOTO-OP",
         "durationMin": 10,
         "description": "Cúpula dourada da Secession."
       },
       {
-        "time": "16:05",
+        "time": "16:00",
         "placeId": "karlskirche",
         "priority": "MUST-SEE",
         "durationMin": 30,
         "description": "Igreja barroca."
       },
       {
-        "time": "16:45",
+        "time": "16:35",
         "placeId": "staatsoper",
         "priority": "PHOTO-OP",
         "durationMin": 10,
         "description": "Ópera de Viena."
       },
       {
-        "time": "17:00",
+        "time": "16:45",
         "placeId": "albertina",
         "priority": "NICE-TO-HAVE",
         "durationMin": 15,
         "description": "Terraço da Albertina (entrada no museu opcional)."
       },
       {
-        "time": "17:20",
+        "time": "17:05",
         "placeId": "kaertner-strasse",
         "priority": "PHOTO-OP",
         "durationMin": 20,
         "description": "Kärntner Straße até o Graben."
       },
       {
-        "time": "17:45",
+        "time": "17:25",
         "placeId": "stephansdom",
         "priority": "MUST-SEE",
-        "durationMin": 30,
+        "durationMin": 25,
         "description": "Stephansdom iluminada por fora (interior turístico já fechado às 16h30; a feira da Stephansplatz e a do Rathausplatz terminaram em 26/12)."
       },
       {
-        "time": "18:30",
-        "placeId": "wintermarkt-prater",
-        "priority": "MUST-SEE",
-        "durationMin": 90,
-        "description": "FEIRA DE NATAL: U1 de Stephansplatz até Praterstern; Wintermarkt aos pés da roda-gigante, jantar nas barracas (29/12: 12h–22h)."
+        "time": "17:50",
+        "placeId": "wienderland",
+        "priority": "LOGISTICS",
+        "durationMin": 0,
+        "description": "Volta: U3 de Stephansplatz (sentido Ottakring) até Zieglergasse. Estar na pensão até 18h25."
       }
     ]
   },
@@ -1233,11 +1242,11 @@ export const DAYS = [
         "description": "FEIRA DE NATAL: K&K Weihnachtsmarkt diante do palácio, ao anoitecer, com as luzes refletidas no espelho d'água (30/12: 11h–21h)."
       },
       {
-        "time": "17:30",
-        "placeId": "cafe-central",
-        "priority": "NICE-TO-HAVE",
-        "durationMin": 60,
-        "description": "Café vienense (ou Demel / Sacher); bonde D até o centro."
+        "time": "17:45",
+        "placeId": "wintermarkt-prater",
+        "priority": "MUST-SEE",
+        "durationMin": 120,
+        "description": "FEIRA DE NATAL: do Belvedere, U1 de Südtiroler Platz-Hauptbahnhof até Praterstern (cerca de 30 min no total); Wintermarkt aos pés da roda-gigante, jantar nas barracas (30/12: 12h–22h)."
       }
     ]
   },
