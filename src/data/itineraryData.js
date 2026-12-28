@@ -56,6 +56,15 @@ export const CATEGORIES = {
 
 export const CHANGELOG = [
   {
+    "version": 11,
+    "date": "2026-12-28",
+    "items": [
+      "30/12 com as três feiras: Belvedere às 16h05, Schönbrunn iluminada às 17h30 e Prater às 19h20.",
+      "30/12: a feira de Schönbrunn saiu da manhã; almoço mais longo, das 12h às 13h30.",
+      "Reserva para o Prater, se houver cansaço: 31/12 às 15h15, antes da ópera."
+    ]
+  },
+  {
     "version": 10,
     "date": "2026-12-28",
     "items": [
@@ -451,7 +460,7 @@ export const CITIES = {
 };
 
 export const DATA_VERSION = {
-  "number": 10,
+  "number": 11,
   "updatedAt": "2026-12-28"
 };
 
@@ -1190,7 +1199,7 @@ export const DAYS = [
     "city": "viena",
     "title": "Viena — Schönbrunn e Belvedere",
     "baseHotel": "wienderland",
-    "holidayAlert": "Dois horários marcados: Schönbrunn 08h45–09h00 e Belvedere 14h00–14h15.",
+    "holidayAlert": "Dois horários marcados: Schönbrunn 08h45–09h00 e Belvedere 14h00–14h15. Noite com três feiras: a de Schönbrunn fecha às 19h e a do Prater às 22h. Se houver cansaço, deixar o Prater para 31/12 às 15h15 (sair de lá até 17h20 para a ópera).",
     "items": [
       {
         "time": "08:00",
@@ -1207,25 +1216,18 @@ export const DAYS = [
         "description": "Palácio com audioguia (Sisi Pass). Entrada entre 08h45 e 09h00."
       },
       {
-        "time": "10:05",
-        "placeId": "schoenbrunn",
-        "priority": "MUST-SEE",
-        "durationMin": 45,
-        "description": "FEIRA DE NATAL: feira de Natal e Ano-Novo no Ehrenhof, diante do palácio (abre às 10h; 30/12: 10h–19h)."
-      },
-      {
-        "time": "10:55",
+        "time": "10:15",
         "placeId": "gloriette",
         "priority": "PHOTO-OP",
-        "durationMin": 40,
+        "durationMin": 60,
         "description": "Subida pelos jardins até a Gloriette."
       },
       {
         "time": "12:00",
         "placeId": "naschmarkt",
         "priority": "FOOD",
-        "durationMin": 60,
-        "description": "U4 de Schönbrunn até Kettenbrückengasse; almoço no Naschmarkt (ou nas barracas da feira de Schönbrunn)."
+        "durationMin": 90,
+        "description": "U4 de Schönbrunn até Kettenbrückengasse; almoço sentado, em lugar aquecido, no Naschmarkt."
       },
       {
         "time": "14:00",
@@ -1238,15 +1240,29 @@ export const DAYS = [
         "time": "16:05",
         "placeId": "belvedere-superior",
         "priority": "MUST-SEE",
-        "durationMin": 60,
-        "description": "FEIRA DE NATAL: K&K Weihnachtsmarkt diante do palácio, ao anoitecer, com as luzes refletidas no espelho d'água (30/12: 11h–21h)."
+        "durationMin": 45,
+        "description": "FEIRA DE NATAL: K&K Weihnachtsmarkt diante do palácio, ao anoitecer, com as luzes refletidas no espelho d'água (30/12: 11h–21h). Sair às 16h50 para Schönbrunn."
       },
       {
-        "time": "17:45",
+        "time": "17:30",
+        "placeId": "schoenbrunn",
+        "priority": "MUST-SEE",
+        "durationMin": 70,
+        "description": "FEIRA DE NATAL: feira de Natal e Ano-Novo no Ehrenhof, com o palácio iluminado (30/12: fecha às 19h). Sair às 18h40."
+      },
+      {
+        "time": "19:20",
         "placeId": "wintermarkt-prater",
         "priority": "MUST-SEE",
-        "durationMin": 120,
-        "description": "FEIRA DE NATAL: do Belvedere, U1 de Südtiroler Platz-Hauptbahnhof até Praterstern (cerca de 30 min no total); Wintermarkt aos pés da roda-gigante, jantar nas barracas (30/12: 12h–22h)."
+        "durationMin": 100,
+        "description": "FEIRA DE NATAL: U4 (sentido Heiligenstadt) até Karlsplatz e U1 (sentido Leopoldau) até Praterstern, uns 40 min. Wintermarkt aos pés da roda-gigante e jantar nas barracas (30/12: 12h–22h)."
+      },
+      {
+        "time": "21:00",
+        "placeId": "wienderland",
+        "priority": "LOGISTICS",
+        "durationMin": 0,
+        "description": "Volta: U1 de Praterstern até Stephansplatz e U3 (sentido Ottakring) até Zieglergasse. Chegada por volta de 21h40."
       }
     ]
   },
